@@ -10,7 +10,7 @@ These are the existing project owners' published assets, retrieved on 2026-11-11
 | `mskb-cover.jpg` | [MSKB BOOTH cover](https://booth.pximg.net/4d43f309-4b63-436d-8658-a1e19487aaed/i/9093442/cafffba0-1c86-4840-b321-d6e0165c0a8a_base_resized.jpg) — retained source artwork; not used by the current list |
 | `overrec-icon.png` | [OverRec documentation icon](https://raw.githubusercontent.com/misyaguziya/OverRec-Docs/22d1ac2d509e0571dc71ae12cadce0bd9bd6936b/static/img/icon.png) — retrieved unchanged on 2026-11-20, 256×256px |
 | `vrct-tts-icon.png` | [VRCT-TTS icon](https://raw.githubusercontent.com/misyaguziya/VRCT-TTS/acbda445ae97740488c213512e131e2cc3fb5e6a/img/icon.png) |
-| `osclogger.png` | [OSCLogger icon](https://raw.githubusercontent.com/misyaguziya/OSCLogger/9ca8dc5cf5de02296d737ac37638aa9b35cd846e/icon.ico) — unchanged embedded PNG payload, offset22, length42620 bytes |
+| `osclogger.png` | [OSCLogger icon](https://raw.githubusercontent.com/misyaguziya/OSCLogger/727c2c06cb83ffdfbf192722e97efacde03fc2f3/icon.ico) — largest embedded PNG payload extracted unchanged from the ICO, 256×256px |
 | `oscsignalcraft-cover.jpg` | [OSCSignalCraft BOOTH cover](https://booth.pximg.net/4d43f309-4b63-436d-8658-a1e19487aaed/i/5351560/91cdce40-22d5-4d2c-b5f2-d22bf8d481c0_base_resized.jpg) — icon region: x252, y343, width520, height352 of the 1024px image |
 | `window-shrinker-cover.jpg` | [VRC Window Shrinker BOOTH cover](https://booth.pximg.net/4d43f309-4b63-436d-8658-a1e19487aaed/i/5270832/fc392dfd-be4a-447c-aa9f-a4805ae48cf8_base_resized.jpg) — icon region: x240, y310, width544, height544 of the 1024px image |
 

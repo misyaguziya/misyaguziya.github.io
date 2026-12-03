@@ -5,16 +5,20 @@ import { projects, boothUrl } from '../src/projects.js';
 import { createWindows, windowReducer, fitRect } from '../src/windowing.js';
 
 const bounds = { width: 1440, height: 796 };
-test('original content is preserved alongside the new OverRec destinations', () => {
+test('original content is preserved alongside current BOOTH and video destinations', () => {
   const original = readFileSync(new URL('./fixtures/original-site.html', import.meta.url), 'utf8');
   const originalLinks = [...original.matchAll(/<a[^>]*href="(https:[^"]+)"/g)].map(match => match[1]);
   const actualLinks = [...projects.flatMap(project => project.links.map(([, href]) => href)), boothUrl];
   assert.equal(projects.length, 7);
-  assert.equal(actualLinks.length, 17);
+  assert.equal(actualLinks.length, 21);
   assert.deepEqual(actualLinks.sort(), [...originalLinks,
     'https://misyaguziya.booth.pm/items/9175989',
+    'https://misyaguziya.booth.pm/items/9285080',
+    'https://misyaguziya.booth.pm/items/9285154',
     'https://misyaguziya.github.io/OverRec-Docs/',
     'https://www.youtube.com/watch?v=MmgiEayaoLs',
+    'https://www.youtube.com/watch?v=csTOTU_uzrw',
+    'https://www.youtube.com/watch?v=wPUUV1dQVKc',
     'https://github.com/misyaguziya/OverRec-Docs/issues',
   ].sort());
   for (const project of projects.filter(project => project.id !== 'overrec')) {

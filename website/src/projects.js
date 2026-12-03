@@ -18,16 +18,20 @@ export const projects = [
     ['Issues', 'https://github.com/misyaguziya/OverRec-Docs/issues'],
   ] },
   { id: 'vrct-tts', name: 'VRCT-TTS', icon: '/assets/projects/vrct-tts-icon.png', description: 'VRCTと連携して多言語対応の音声合成を行うアプリケーション', links: [
+    ['Download', 'https://misyaguziya.booth.pm/items/9285154'],
     ['Repository', 'https://github.com/misyaguziya/VRCT-TTS'],
   ] },
-  { id: 'osclogger', name: 'OSCLogger', icon: '/assets/projects/osclogger.png', description: 'VRChat用のCLIベースのOSCのログを取得するアプリケーション', links: [
+  { id: 'osclogger', name: 'OSCLogger', icon: '/assets/projects/osclogger.png', description: 'VRChatで受信したOSCを一覧表示・記録するアプリケーション', links: [
+    ['Download', 'https://misyaguziya.booth.pm/items/9285080'],
     ['Repository', 'https://github.com/misyaguziya/OSCLogger'],
   ] },
   { id: 'oscsignalcraft', name: 'OSCSignalCraft', icon: '/assets/projects/oscsignalcraft-cover.jpg', description: 'VRChat用のExpressionMenuからwindowsのソフトを起動するアプリケーション', links: [
     ['Download', 'https://misyaguziya.booth.pm/items/5351560'],
+    ['紹介動画', 'https://www.youtube.com/watch?v=csTOTU_uzrw'],
   ] },
   { id: 'window-shrinker', name: 'VRC Window Shrinker', icon: '/assets/projects/window-shrinker-cover.jpg', description: 'VRChatのウィンドウを小さくして最小化するアプリケーション', links: [
     ['Download', 'https://misyaguziya.booth.pm/items/5270832'],
+    ['紹介動画', 'https://www.youtube.com/watch?v=wPUUV1dQVKc'],
   ] },
 ];
 export const boothUrl = 'https://misyaguziya.booth.pm/';
